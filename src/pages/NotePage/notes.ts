@@ -22,5 +22,12 @@ export const notes: readonly Note[] = [
         hashTags: ['#Agent'],
         summary: '介紹Token, Context, MCP與降低Token的工具。',
         link: 'https://cuddly-baron-1e5.notion.site/I-Agent-421b4b83d166805e9119eaf0e4ca2a9e'
+    },
+    {
+        categoryImage: 'agent',
+        title: 'II. 淺談Agent設定資料夾定義',
+        hashTags: ['#Agent'],
+        summary: '不同工具的代理人資料夾架構與代理人資料夾定義說明',
+        link:'https://cuddly-baron-1e5.notion.site/II-Agent-422b4b83d166806a905de61d9dda03f9'
     }
 ];
