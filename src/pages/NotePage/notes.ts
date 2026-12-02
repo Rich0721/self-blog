@@ -29,5 +29,12 @@ export const notes: readonly Note[] = [
         hashTags: ['#Agent'],
         summary: '不同工具的代理人資料夾架構與代理人資料夾定義說明',
         link:'https://cuddly-baron-1e5.notion.site/II-Agent-422b4b83d166806a905de61d9dda03f9'
+    },
+    {
+        categoryImage: 'agent',
+        title: 'III-I. Mail Category Agent',
+        hashTags: ['#Agent'],
+        summary: '透過Gmail MCP，客製化一個協助將郵件進行標籤分類的代理人',
+        link:'https://cuddly-baron-1e5.notion.site/III-I-Mail-Category-Agent-428b4b83d16680a2a607f10ad4fcd617'
     }
 ];
