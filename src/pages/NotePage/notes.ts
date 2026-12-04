@@ -36,5 +36,12 @@ export const notes: readonly Note[] = [
         hashTags: ['#Agent'],
         summary: '透過Gmail MCP，客製化一個協助將郵件進行標籤分類的代理人',
         link:'https://cuddly-baron-1e5.notion.site/III-I-Mail-Category-Agent-428b4b83d16680a2a607f10ad4fcd617'
+    },
+    {
+        categoryImage: 'agent',
+        title: 'III-II. Mail Category Skill',
+        hashTags: ['#Agent'],
+        summary: '與 Mail Category Agent功能相同，只是特別將分類方法變成技能，方便在不同代理人中重複使用',
+        link:'https://cuddly-baron-1e5.notion.site/III-II-Mail-Category-Skill-428b4b83d16680cb8adde149c70c51ac'
     }
 ];
